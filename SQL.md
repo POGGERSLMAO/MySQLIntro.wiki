@@ -19,7 +19,7 @@ show test;
 select * from test;
 alter table test add body varchar(255) not null;
 describe test;
-
-alter table test add body varchar(255) not null;
+alter table test add body varchar(255) notnull;
+insert into test (body) values ("Hope this works");
 
     
